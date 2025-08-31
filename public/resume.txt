@@ -1,0 +1,85 @@
+SHRUTI KULKARNI
+Computer Science Engineering Student | Full Stack Developer | AI/ML Enthusiast
+================================================================
+
+CONTACT INFORMATION
+------------------
+Email: shruti.kulkarni@example.com
+LinkedIn: https://www.linkedin.com/in/shruti-kulkarni-179a28341
+GitHub: https://github.com/shrutu0929
+Location: Nanded, Maharashtra, India
+
+EDUCATION
+---------
+Bachelor of Engineering in Computer Science
+Expected Graduation: 2025
+University: [Your University Name]
+CGPA: [Your CGPA]
+
+TECHNICAL SKILLS
+----------------
+Programming Languages: JavaScript, Python, Java, C++
+Web Technologies: React.js, Node.js, HTML5, CSS3, Tailwind CSS
+Databases: MongoDB, MySQL, PostgreSQL
+Tools & Technologies: Git, GitHub, VS Code, Figma
+Frameworks: Express.js, Django, Bootstrap
+Cloud Platforms: AWS, Heroku, Vercel
+Other: RESTful APIs, Responsive Design, Version Control
+
+PROJECTS
+---------
+1. Personal Portfolio Website
+   - Technologies: React.js, Tailwind CSS, Framer Motion
+   - Features: Responsive design, smooth animations, modern UI/UX
+   - Status: Completed and deployed
+
+2. [Project Name 2]
+   - Technologies: [List technologies used]
+   - Description: [Brief description]
+   - Status: [Completed/In Progress]
+
+3. [Project Name 3]
+   - Technologies: [List technologies used]
+   - Description: [Brief description]
+   - Status: [Completed/In Progress]
+
+EXPERIENCE
+----------
+- Full Stack Development Internship
+  Duration: [Duration]
+  Company: [Company Name]
+  Key Responsibilities: [List key responsibilities]
+
+- Open Source Contributions
+  - Contributed to [Project Names]
+  - [Brief description of contributions]
+
+- Hackathon Participation
+  - [Hackathon Name] - [Achievement/Result]
+  - [Hackathon Name] - [Achievement/Result]
+
+CERTIFICATIONS
+--------------
+- [Certification Name] - [Issuing Organization] - [Year]
+- [Certification Name] - [Issuing Organization] - [Year]
+
+LANGUAGES
+---------
+English (Professional), Hindi (Native), Marathi (Native)
+
+INTERESTS & ACTIVITIES
+----------------------
+- Web Development and UI/UX Design
+- Machine Learning and Artificial Intelligence
+- Problem Solving and Algorithm Design
+- Open Source Development
+- Participating in Coding Competitions
+- Reading Tech Blogs and Documentation
+
+ADDITIONAL INFORMATION
+---------------------
+- Strong problem-solving and analytical skills
+- Excellent communication and teamwork abilities
+- Quick learner with passion for new technologies
+- Active participation in college technical events
+- Member of [Technical Clubs/Organizations]

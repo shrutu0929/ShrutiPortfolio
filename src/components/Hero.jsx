@@ -75,6 +75,7 @@ const Hero = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="btn-glow btn-glow-purple"
+              onClick={() => window.open('/shrutiiii.pdf', '_blank')}
             >
               Download Resume
             </motion.button>
